@@ -94,7 +94,7 @@ def enrich_event(reader, event, user_state, speed_threshold_kmh=900):
     result["lat"] = geo["lat"]
     result["lon"] = geo["lon"]
 
-    login_time = datetime.strptime(event["timestamp"], "%H:%M")
+    login_time = datetime.fromisoformat(event["timestamp"])
 
     prev = user_state.get(event["user"])
     if prev is not None:
@@ -121,10 +121,10 @@ if __name__ == "__main__":
     user_state = {}
 
     events = [
-        {"user": "marcel", "ip": "192.168.0.10", "timestamp": "12:00"},
-        {"user": "marcel", "ip": "5.151.135.60", "timestamp": "12:30"},
-        {"user": "marcel", "ip": "999.123.765.54", "timestamp": "13:00"},
-        {"user": "marcel", "ip": "8.8.8.8", "timestamp": "13:30"},
+        {"user": "marcel", "ip": "192.168.0.10", "timestamp": "2026-12-30T12:00:00"},
+        {"user": "marcel", "ip": "5.151.135.60", "timestamp": "2026-12-30T12:30:00"},
+        {"user": "marcel", "ip": "999.123.765.54", "timestamp": "2026-12-30T13:00:00"},
+        {"user": "marcel", "ip": "8.8.8.8", "timestamp": "2026-12-30T13:30:00"},
     ]
 
     with geo_db.Reader(
