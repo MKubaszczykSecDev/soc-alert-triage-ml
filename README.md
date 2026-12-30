@@ -13,6 +13,6 @@ Full architectural designs, mathematical proofs, feature engineering rationale, 
 * Milestone 1: Home lab & Wazuh SIEM configuration (COMPLETED)
 * Milestone 2: System architecture, mathematics, and ML feature specification (COMPLETED)
 * Milestone 3: Behavioral enrichment engine (src/enrichment.py - GeoLite2 & Haversine cache) (COMPLETED)
-* Milestone 3.5: Log Ingestion & Log file Creation (PENDING)
+* Milestone 3.5: Log Ingestion & Log file Creation (COMPLETED)
 * Milestone 4: Feature preprocessing & random forest training pipeline (UPCOMING)
 * Milestone 5: Live alert triage & evaluation (UPCOMING)
