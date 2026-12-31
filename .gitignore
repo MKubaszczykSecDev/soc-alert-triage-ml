@@ -4,3 +4,4 @@ __pycache__/
 *.mmdb
 data/raw/*
 !data/raw/.gitkeep
+models/
